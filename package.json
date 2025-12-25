@@ -1,0 +1,53 @@
+{
+  "name": "@yisrime/liquid-glass-vue",
+  "version": "1.0.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "Yis_Rime <yis_rime@outlook.com> (https://github.com/YisRime)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YisRime/liquid-glass-vue.git"
+  },
+  "homepage": "https://github.com/YisRime/liquid-glass-vue#readme",
+  "keywords": [
+    "vue",
+    "liquid-glass",
+    "shader",
+    "ui",
+    "component"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "types": "./dist/index.d.ts",
+  "module": "./dist/liquid-glass-vue.js",
+  "main": "./dist/liquid-glass-vue.umd.cjs",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/liquid-glass-vue.js",
+      "require": "./dist/liquid-glass-vue.umd.cjs"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "typescript": "~5.6.3",
+    "vite": "^6.0.0",
+    "vite-plugin-dts": "^4.5.4",
+    "vue": "^3.5.24",
+    "vue-tsc": "^3.1.4"
+  }
+}
